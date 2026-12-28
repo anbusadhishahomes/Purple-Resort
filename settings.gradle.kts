@@ -13,5 +13,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "CustomerServiceManager"
+rootProject.name = "PurpleResortBookingPortal"
 include(":app")
