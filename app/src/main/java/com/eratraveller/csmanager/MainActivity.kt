@@ -1,4 +1,4 @@
-package com.eratraveller.csmanager
+package com.purpleresort.bookingportal
 
 import android.annotation.SuppressLint
 import android.app.Activity
