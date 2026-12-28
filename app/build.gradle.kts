@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.eratraveller.csmanager"
+    namespace = "com.purpleresort.bookingportal"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.eratraveller.csmanager"
+        applicationId = "com.purpleresort.bookingportal"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
